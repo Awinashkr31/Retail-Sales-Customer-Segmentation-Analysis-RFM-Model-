@@ -1,0 +1,12 @@
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Database
+retail.db
+
+# Data
+data/
+*.xlsx
+*.csv
